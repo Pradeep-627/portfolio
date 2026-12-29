@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    background-color: #050807;
+    color: #f4f5f6;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: transparent;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Salt.-inspired ultra-bold geometric sans for PORTFOLIO */
+.font-salt {
+  font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* RISE UP-inspired tall, condensed heavy display font for PRADEEP */
+.font-rise-up {
+  font-family: 'Anton', Impact, sans-serif;
+}
+
+.font-grotesk {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.font-cinematic {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-caslon {
+  font-family: 'Caslon 540', 'Libre Caslon Text', Georgia, serif;
+}
+
+/* Soft Gradient Animated Background Blobs (Green palette restricted to background) */
+@keyframes softGlowDriftA {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(8%, -6%, 0) scale(1.12);
+  }
+}
+
+@keyframes softGlowDriftB {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-9%, 7%, 0) scale(1.15);
+  }
+}
+
+@keyframes softGlowPulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.08);
+  }
+}
+
+.soft-grad-a {
+  animation: softGlowDriftA 14s ease-in-out infinite;
+}
+
+.soft-grad-b {
+  animation: softGlowDriftB 18s ease-in-out infinite;
+}
+
+.soft-grad-pulse {
+  animation: softGlowPulse 10s ease-in-out infinite;
+}
+
+/* Horizontal Infinite Carousel for Core Skills */
+@keyframes infiniteCarousel {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-carousel {
+  display: flex;
+  width: max-content;
+  animation: infiniteCarousel 22s linear infinite;
+}
+
+.carousel-wrapper:hover .animate-carousel {
+  animation-play-state: paused;
+}
+
+/* Neutral frosted dark glass cards (NOT green) */
+.glass-card {
+  background: rgba(14, 16, 17, 0.58);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-card-strong {
+  background: rgba(12, 14, 15, 0.84);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* Minimal text glow for PRADEEP */
+.text-glow-minimal {
+  text-shadow: 0 0 28px rgba(218, 241, 222, 0.22), 0 0 64px rgba(142, 182, 155, 0.18);
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050807;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
